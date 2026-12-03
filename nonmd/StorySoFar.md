@@ -12,7 +12,8 @@ Violet Haskel: A thoughtful Thinker woman in Ralph's party.\
 Fred Python: A tall Worker with Ralph's party, who has since died. \
 Lucky (Athena Perl): A Perfect who has been Transmitted, secretly posing as an Unwanted so horrible things don't happen to her. She knows a lot about the Tower of Worlds.\
 Vulkan Lisp: the dungpit Perfect who was betrothed to Athena, and also tried to force himself on Stella. A total creep.\
-Paul OCaml: A mechanic with the caravan to Ironspire, who knew Stella from before his Transmission. Possibly a stalker.
+Paul OCaml: A mechanic with the caravan to Ironspire, who knew Stella from before his Transmission. Definitely a stalker.\
+Kevin Rust: a defense lawyer paid by Mr. Pony
 
 The story so far:
 
@@ -137,3 +138,9 @@ Chapter 52: Violet survives, to everyone's relief. It turns out it was a side ef
 Chapter 53: Paul demands they teach him magic, and proceeds to act like a jerk, throwing a massive tantrum that **RETCON ALERT** nearly drives the party insane. He sulks off eventually, and a distressed Lucky reveals that a Hold had tortured her for magical knowledge, then killed her when they misunderstood and the knowledge failed. Then her Perfect benefactors destroyed the Hold with endless monsters, and they belatedly realize they'll do the same to Paul... who screams for help!
 
 Chapter 54: Without any way to help, they listen to him scream and go silent, then decide to move on without investigating. Spider-riders still come, and Stella still is tormented. They arrive at Northreach and Stella and James head to her old factory to get the materials refined. Guards show up, with an arrest warrant! 
+
+Chapter 55: The warrant accuses them of assault, theft, and even treason! They get hauled off to Gemstar, the capital of the Alliance. They begin to interrogate James in a prison, when someone steps in.
+
+Chapter 56: It turns out Stella's boss had written a letter to Mr. Pony, the owner of the corporation, who had paid for a defense lawyer, Mr. Rust. James, Stella, and he sort out their defense. On the trial day, they see Lucky and the rest of the party again... and the judge, an Arbiter, recognizes Lucky.
+
+Chapter 57: Paul had indeed accused them of assaulting him and stealing the ring. The trial goes swimmingly for the party, as the judge sides with them on every issue. Then when Paul loses, he draws his sword and attacks!
