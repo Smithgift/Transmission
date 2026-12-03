@@ -146,7 +146,7 @@ Lucky shook her head. "Another mystery of the Oru."
 
 "For once in the history of the Tower of Worlds, suddenly the Oru began caring about real world physics in insane detail," Lucky said. "Delta-v, periapsis and apoapsis, orbital mechanics, y'know _rocket science._ And more than that, because traveling between stars in the Heavens requires devices very close to real world hyperdrives. It's just so bizarre to go from fantasy physics to accuracy about the arcane subjects. Except the ships still use electrohydralics and all that strange Oru physics internally. It makes no sense."
 
-"That doesn't make sense," Violet said. "I wonder why they wanted this?"
+"You're right, that doesn't make sense," Violet said. "I wonder why they wanted this?"
 
 "No clue." Lucky shrugged.
 

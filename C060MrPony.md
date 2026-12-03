@@ -82,4 +82,6 @@ James saw Lucky start to tremble out of the corner of his eye. "We're going to w
 
 "I can help you with that, too," Mr. Pony said. He went to his desk, and pulled out a drawer.
 
-Then he pulled out an enormous wad of key fragments, and placed them on his desk. "Name your price," he said again. "I can beat it."
+Then he pulled out an enormous wad of key fragments, and placed them on his desk.
+
+"Name your price," he said again. "I can beat it."

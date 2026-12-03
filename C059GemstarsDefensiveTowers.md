@@ -22,7 +22,7 @@ Outside, the guests looked up, open-mouthed, at the battle in the sky. A colossa
 
 "No, we already have a key fragment from the Great Wyrm."
 
-So it was all pointless. The attack had no bearing on them, other than that Vulkan was willing to try to destroy a metropolis as long as it would kill James, Stella, or Lucky. James held Stella close as she sobbed.
+So it was all pointless. The attack had no bearing on them, other than that Vulkan was willing to try to destroy an entire metropolis as long as it might kill James, Stella, or Lucky in the process. James held Stella close as she sobbed.
 
 "A-a-all I w-w-wanted," Stella cried. "Just one night. Just one."
 
@@ -44,7 +44,7 @@ Stella took a deep breath. "Is there _anything_ we can do?"
 
 "James!" Stella pleaded. "Not here!"
 
-Lucky got up next to James and whispered in his ear. "I did, and I'm sorry. But I can't change the past. And the future is out of my control. It's only my present that I can control."
+Lucky got up next to James and whispered in his ear. "I did, and I'm sorry. But I can't change the past. And I don't have power over the future. I only have control over my actions in the present."
 
 ROAR! BOOM!
 
@@ -96,7 +96,7 @@ The judge stared at Lucky. "Athena? Is it really you?"
 
 "I fell in love with an Unwanted. His name was Joshua."
 
-"I see," the judge said. "I remember how you argued against my Transmission. Surely... surely you know a way out of this place? The Underneath treated me so terribly."
+"I see," the judge said. "I remember how you argued against my Transmission. Surely... surely you know a way out of this place? The Underneath treated me so terribly..."
 
 Lucky shook her head. "We're trying to get out, too. No way I know of other than to climb to the eighth world."
 
@@ -112,7 +112,7 @@ Lucky shook her head. "We're trying to get out, too. No way I know of other than
 
 "No," Lucky said, shaking her head. "I'm just another Transmitted, only one who knows about the Oru."
 
-"You... you can't just _leave_ me here! I made you win"
+"You... you can't just _leave_ me here! I made you win your case!"
 
 "Your honor, I'm trying to get out, too!"
 
