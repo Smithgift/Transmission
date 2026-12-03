@@ -14,7 +14,7 @@ James picked up the bola and tried to find an opening to use, but Violet and Pau
 
 The baliff grabbed the judge with a mighty arm and carried him overhead out of the room.
 
-"Just give me magic!" Paul said, then groaned, then disappeared. Violet crashed into the floor, covered in glowing red cuts. James looked through his inventory for salves and immediately started to rub them on Violet.
+"Just give me magic!" Paul said, then groaned, then disappeared. Violet crashed into the floor, covered in glowing red cuts. James looked through his inventory for salves.
 
 "The fire!" someone shouted, and James belatedly realized that the baliff had ran because the room was blazing. Mr. Solidity ran for it. Stella and Lucky helped pick Violet up and the party squeezed out, too, followed by Mr. Rust.
 
@@ -26,7 +26,7 @@ The party paused outside the crowd of evacuees. James looked back, but he didn't
 
 "I'll be fine," she said, but checked her stats all the same. "Ralph?"
 
-"Nothing more than that cuts."
+"Nothing more than cuts."
 
 "Ralph, your hands!" Stella cried.
 
@@ -34,7 +34,7 @@ The party paused outside the crowd of evacuees. James looked back, but he didn't
 
 They hurried the rest of the way out. A crowd of guards, staff, lawyers, a very distressed judge, and even two other accused waiting trial all looked up at the smoke spewing out of the building. The smoke inhalation should have killed them, too, James realized, but he was not going to complain about Oru physics over that, either. The statue of Justice stood atop the building, as if reminding everyone that justice was blind even to fire evacuations.
 
-"Nurck," James said as they found a place to sit. "Don't tell me we'll---"
+"Nurck," James said as they found a place to sit. "Don't tell me we'll be charged with---"
 
 "Ssh!" Lucky hissed.
 
@@ -98,7 +98,7 @@ The place they were staying at was less "inn" and more "hotel." The building tow
 
 "Who is this guy, anyway?"
 
-"The founder of Pony Polytechnic, and the richest man in the Free Alliance," Stella said. She rolled over and sighed. "I never imagined I would get to lay in a bed this comfortable ever again."
+"The founder of Pony Polytechnic, and the richest man in the Free Alliance," Stella said. She rolled over and sighed in relief. "I never imagined I would get to lay in a bed this comfortable ever again."
 
 James thought about it. He had despised the rich Holdsmen who ruled Blue Sunrise for laying around in their guilded cages, but maybe they had a point. If he was a billionaire on the Surface, would he really want to throw that all away to worldclimb to a world where he was a nobody?
 
@@ -146,7 +146,7 @@ Lucky shook her head. "Another mystery of the Oru."
 
 "For once in the history of the Tower of Worlds, suddenly the Oru began caring about real world physics in insane detail," Lucky said. "Delta-v, periapsis and apoapsis, orbital mechanics, y'know _rocket science._ And more than that, because traveling between stars in the Heavens requires devices very close to real world hyperdrives. It's just so bizarre to go from fantasy physics to accuracy about the arcane subjects. Except the ships still use electrohydralics and all that strange Oru physics internally. It makes no sense."
 
-"That does make no sense," Violet said. "I wonder why?"
+"That doesn't make sense," Violet said. "I wonder why they wanted this?"
 
 "No clue." Lucky shrugged.
 
