@@ -36,13 +36,13 @@ They hurried the rest of the way out. A crowd of guards, staff, lawyers, a very 
 
 "Nurck," James said as they found a place to sit. "Don't tell me we'll be charged with---"
 
-"Ssh!" Lucky hissed.
+"Ssh!" Lucky hissed. She got out some salves and attended to Violet, while James went to Ralph. One rub of the salve and his fingers started regrowing.
 
 The judge and baliff came up to them. "When... when this is over," he said. "I want to see all of you in my chambers. When I have chambers."
 
 "Understood," Mr. Rust said. "Ms. Cobol, Mr. Algol? You'll probably want to get dressed."
 
-Yeah, everyone was looking at them. Lucky whispered something in Stella's ear; he overheard "---cast---"
+Yeah, everyone was looking at them. Lucky whispered something in Stella's ear; he overheard "---garments---"
 
 She nodded, and got up. "Let's get... dressed..."
 
@@ -62,7 +62,7 @@ Outside, the rest of party was discussing something with angry whispers. "Hey, g
 
 James didn't know how to answer that and Stella, though she had never met him, remained respectfully silent, too.
 
-"I think our first order of business is to find new weapons and armor," Lucky said. "We still have some money saved up. Unfortunately, prices are going to be high."
+"I think our first order of business is to find new weapons and armor," Lucky said. "We still have some money saved up. Unfortunately, prices are going to be high here in Gemstar."
 
 Stella took a deep breath and said "Tomorrow, please."
 

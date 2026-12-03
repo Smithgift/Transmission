@@ -1,4 +1,4 @@
-## Gemstar's Defensive Towers
+## Gemstar's Tower's Defense
 
 Stella immediately started crying. _"WHY!?"_
 
@@ -6,7 +6,7 @@ James rushed to her, and held her in his arms without a word. She cried into his
 
 He heard Violet talking behind him. "He must have been waiting for some reason."
 
-"Gemstar will survive," Ralph said. "But we need to evacuate."
+"Gemstar will survive," Ralph said. "But we need to evacuate this building."
 
 _BOOM!_ Memories of a battle not long buried were reborn in James's mind. He picked Stella up, who clung to him. "We're going to be fine. _You're_ going to be fine."
 
@@ -48,13 +48,13 @@ Lucky got up next to James and whispered in his ear. "I did, and I'm sorry. But 
 
 ROAR! BOOM!
 
-"Sorry," James said, and looked up. For the fact that they were all essentially helpless while the Titan could kill them if the battle went wrong or they were caught in collateral damage, they didn't really have anything else to do but watch the battle from a distance.
+"Sorry," James said, and looked up. For the fact that they were all essentially helpless while the Titan could kill them if they were caught in collateral damage, they didn't really have anything else to do but watch the battle from a distance.
 
 No, James thought. Lucky did have a point. There was something he _could_ do. He held on to Stella and stroked her back as she cried.
 
 * * *
 
-The party spent the battle just cowering. It eventually became morbidly fascinating to James after all, and he saw that the battle was going much better than against Ironspire. Far more cannons fired back, and it seemed Gemstar's defenders had plenty of scrolls laying around to pelt it constantly with spells. 
+The party spent the battle just cowering. It eventually became morbidly fascinating to James after all, and he saw that the battle was going much better than against Ironspire. Far more cannons fired back, and it seemed Gemstar's defenders had plenty of scrolls laying around to pelt it constantly with spells.
 
 When the last canon ray of light hit the Great Wyrm and it collapsed in a roar, and the bystanders cheered in victory, the exhausted party headed back to their hotel and crashed.
 
@@ -88,7 +88,7 @@ The judge's chambers were in total disarray from being evacuated, then unevacuat
 
 James did as told.
 
-The judge stared at Lucky. "Athena? Is it really you?"
+The judge's expression turned to a longing stare at Lucky. "Athena? Is it really you?"
 
 "Yes," Lucky said, with obvious reluctance. "I am."
 

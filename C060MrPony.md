@@ -1,4 +1,4 @@
-## Martin Pony
+## Mr. Martin Pony
 
 Lucky had the terrified expression of someone who has been kicked over and over again without mercy seeing a boot rise once again. Stella grabbed her hand and together they ran for it, the rest of the party following. Court staff watched in confusion as they zoomed past.
 
@@ -22,7 +22,7 @@ They watched Lucky physically shake in fear. James didn't know what all had happ
 
 "Should have done that first," James bitterly mused.
 
-"It wouldn't have make a difference, I don't think," Violet said. "But it may be wise for us to leave Gemstar."
+"It wouldn't have make a difference, I don't think," Violet said. "The judge would have found a way. But it may be wise for us to leave Gemstar."
 
 "With what?" Ralph asked. "We still need weapons and armor. And now we're out of money."
 
@@ -36,9 +36,9 @@ James stopped in thought. Maybe that was like laundromat money for the billionai
 
 * * *
 
-Pony Polytechnic's HQ was less a skyscraper and more of a sidescraper, which, considering that the battle had happened last night could happen any night, was probably wise. The long building was made of some metal and not merely smoothstone, and James couldn't tell if it was a status symbol or just extra protection.
+Pony Polytechnic's HQ was less a skyscraper and more of a sidescraper, which, considering that the battle had happened last night could happen any night, was probably wise. The long building was made of some reflective metal and not merely smoothstone, and James couldn't tell if it was a status symbol or just extra protection.
 
-Inside was clearly on the status symbol side. What looked like the most expensive furniture that money could buy in the Underneath lay under glowing chandeliers, and various inventions ran on their own behind protective wooden rails. People in dress shirts or dirty overalls chatted, and a receptionist waited for any new business.
+Inside was clearly more on the status symbol side. What looked like the most expensive furniture that money could buy in the Underneath lay under glowing chandeliers, and various inventions ran on their own behind protective wooden rails. People in dress shirts or dirty overalls chatted, and a receptionist waited for any new business.
 
 "Hello Mr. Rust---" the receptionist started, then cut herself off. "Oh, you're that party? Mr. Pony wants to see you right away."
 
